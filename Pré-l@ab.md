@@ -10,10 +10,10 @@
 
 Presentación
 
-Norma - Ciudad de Mexico - Relaciones Internacionales
-Luis - Cali Colombia - Engenerio Sistemas Multimedia
-Thomáz - São Paulo - Sociologo
-Marco - Cientista Político e Hackerativista
+Norma - Ciudad de Mexico - Relaciones Internacionales  
+Luis - Cali Colombia - Engenerio Sistemas Multimedia  
+Thomáz - São Paulo - Sociologo  
+Marco - Cientista Político e Hackerativista  
 
 Charla anterior:
 Presentación de la idea de Caja - Surgió de una experiencia de comunciación compartida com OpenWRT
@@ -30,13 +30,13 @@ Luis - Aplicações diretas nas comunidades http://www.100en1diacali.com/.  Crea
 Envolvimento de coletivos locais: observatório de favelas, pontos de cultura
 
 
-Norma - Llega 16 en la manana
-Luiz - Llega 15 en la madrugada
-Thomáz - Llega 15 en la mana
-Marco - Llega 16 
-Ricardo Poppi - chega 15 tarde
-Luis - LLega 15 1:30 am
-Mariel - llega el 15 por la tarde ;)
+Norma - Llega 16 en la manana  
+Luiz - Llega 15 en la madrugada  
+Thomáz - Llega 15 en la mana  
+Marco - Llega 16   
+Ricardo Poppi - chega 15 tarde  
+Luis - LLega 15 1:30 am  
+Mariel - llega el 15 por la tarde ;)  
 
 Norma 
 
@@ -50,10 +50,10 @@ Criar uma distribuição caixa mágica, que seja modular e possa rodar em qualqu
 
 Solução de participação Dialoga Brasil poder sincronizar o app offline para intervir nas APIs online quando conectada.
 
-Proposta de MVP
-Portal captivo
-Delibera para participação local
-Dialoga Brasil replicando as informações do dialoga no governo federal
+Proposta de MVP  
+Portal captivo  
+Delibera para participação local  
+Dialoga Brasil replicando as informações do dialoga no governo federal  
 
 Com o MVP, validar o conceito nas comunidades locais que estamos articulando.
 
