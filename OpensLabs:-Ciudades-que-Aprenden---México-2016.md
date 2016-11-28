@@ -5,11 +5,17 @@ Nueva rueda de presentaciones:
 
 
 Adriano Belisário
+
 Juan Eduardo Flores
+
 Rosa Maria Torguet
+
 Toño Yañez
+
 Mariel Zasso
+
 Pablo Bejarano 
+
 Luis Astorquiza
 
 
