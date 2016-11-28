@@ -1,22 +1,24 @@
 Reunión presencial inicial - 28 de noviembre de 2016 - Biblioteca de México
 
 
-Nueva rueda de presentaciones:
+Nueva rueda de presentaciones. Presentes:
 
 
-Adriano Belisário
+Adriano Belisário (Brasil)
 
-Juan Eduardo Flores
+Juan Eduardo Flores (USA/Mexico)
 
-Rosa Maria Torguet
+Rosa Maria Torguet (España)
 
-Toño Yañez
+Toño Yañez (México)
 
-Mariel Zasso
+Mariel Zasso (Brasil)
 
-Pablo Bejarano 
+Pablo Bejarano (Colômbia)
 
-Luis Astorquiza
+Luis Astorquiza (Colômbia)
+
+Ricardo Poppi (mentor, Brasil)
 
 
-Ricardo Poppi
+Hablamos de nuestras capacidades técnicas, de la história de la idea de la Caja Mágica, y de las posibilidades de uso de la Caja. 
